@@ -1,0 +1,6 @@
+{
+  "name": "همیار روستا",
+  "description": "برنامه نیازمندی‌ها، حمل‌ونقل، نوبت‌دهی پزشک و خدمات روستایی با پنل مدیریت جداگانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

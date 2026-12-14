@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">همیار روستا</string>
+    <string name="app_tagline">نیازمندی‌ها، حمل‌ونقل و نوبت پزشک روستاهای همجوار</string>
+
+    <!-- Navigation -->
+    <string name="nav_ads">آگهی‌ها</string>
+    <string name="nav_transport">حمل‌ونقل</string>
+    <string name="nav_doctors">پزشک و نوبت</string>
+    <string name="nav_chat">گفت‌وگو</string>
+    <string name="nav_account">حساب من</string>
+
+    <!-- Common -->
+    <string name="btn_search_hint">جست‌وجو در آگهی‌ها...</string>
+    <string name="label_all_villages">همه روستاها</string>
+    <string name="label_all_categories">همه دسته‌ها</string>
+    <string name="btn_post_ad">ثبت آگهی جدید</string>
+    <string name="btn_call">تماس تلفنی</string>
+    <string name="btn_message">ارسال پیام</string>
+    <string name="btn_submit">ثبت</string>
+    <string name="btn_cancel">انصراف</string>
+    <string name="btn_back">بازگشت</string>
+    <string name="label_price_negotiable">توافقی</string>
+    <string name="label_currency">تومان</string>
+
+    <!-- Auth & Account -->
+    <string name="auth_login_title">ورود به همیار روستا</string>
+    <string name="auth_register_title">ثبت‌نام سریع</string>
+    <string name="auth_name_label">نام و نام خانوادگی</string>
+    <string name="auth_phone_label">شماره موبایل (مثلاً 09123456789)</string>
+    <string name="auth_password_label">رمز عبور (حداقل ۶ کاراکتر)</string>
+    <string name="auth_btn_login">ورود</string>
+    <string name="auth_btn_register">ساخت حساب کاربری</string>
+    <string name="auth_logout">خروج از حساب</string>
+    <string name="auth_delete_account">حذف دائمی حساب کاربری</string>
+    <string name="auth_guest_notice">مشاهده و جست‌وجوی آگهی‌ها برای همه آزاد است. برای ثبت آگهی، درخواست حمل‌ونقل، نوبت پزشک یا پیام‌دادن وارد شوید.</string>
+
+    <!-- Transport -->
+    <string name="transport_title">حمل‌ونقل و پیک روستایی</string>
+    <string name="transport_new_request">درخواست سفر یا باربری</string>
+    <string name="transport_register_driver">ثبت‌نام راننده</string>
+    <string name="transport_private_license_note">عکس گواهینامه محرمانه است و فقط توسط مدیر سامانه بررسی می‌شود و برای کاربران نمایش داده نمی‌شود.</string>
+
+    <!-- Doctors -->
+    <string name="doctors_title">پزشک و نوبت‌دهی</string>
+    <string name="doctors_register">ثبت‌نام پزشک</string>
+    <string name="doctors_book_slot">رزرو این ساعت</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">حریم خصوصی و امنیت</string>
+    <string name="large_text_mode">نوشته‌های درشت (مناسب سالمندان)</string>
+</resources>
